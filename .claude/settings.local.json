@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(where python3 *)",
+      "Bash(where py *)",
+      "Skill(claude-hud:setup)",
+      "Skill(claude-hud:configure)"
+    ]
+  }
+}
